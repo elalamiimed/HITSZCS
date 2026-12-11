@@ -16,7 +16,8 @@ These are student-made review materials for the final exam. They are not officia
 - Chapters 1–12 (Prof. Xingyi Ma), following OpenStax *Biology 2e*
 - Science and the scientific method, chemistry of life, biological molecules, cell structure, cell membranes
 - Energy of life (photosynthesis, glycolysis, Krebs cycle, ATP count), DNA and gene function, replication and mitosis, meiosis, patterns of inheritance
-- Cell communication, immunity, pathogens and major diseases
+- Cell communication
+- Not on the exam: Chapter 12 (Health and diseases). It is still in both sheets, marked as reference only
 
 Grading: reflections and reports 40%, closed-book final exam 60%.
 
